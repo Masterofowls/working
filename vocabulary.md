@@ -1,31 +1,16 @@
 # Vocabulary (English – Russian)
 
-2218 unique words, sorted alphabetically.
+1854 unique words, sorted alphabetically.
 
 ## A
 
-- **a blanket** - одеяло
-- **a bump** - ухаб
-- **a circle** - круг
-- **a clear method** - четкий метод
-- **A cortege of carriages accompanied him** - кортеж из карет сопровождал его
-- **a dispute between friends** - спор между друзьями
-- **a hackneyed situation** - избитая ситуация
-- **A handkerchief** - носовой платок
-- **a leading question** - наводящий вопрос
-- **a prime number** - простое число
-- **A procession of carriages escorted him.** - Его сопровождала вереница экипажей.
-- **a sharp maneuver** - резкий маневр
-- **a slice** - срез
-- **a well-honed method** - отточенный метод
-- **abbreviated name** - сокращенное название
 - **abducted** - похищенный
 - **abduction** - похищение
 - **above** - выше
-- **aboveground crossing** - надземный переход
 - **abrupt** - резкий
 - **absence** - отсутствие
 - **absent** - отсутствовать
+- **abyss** - пропасть
 - **accelerate** - ускорять
 - **acceleration** - ускорение
 - **accessibility** - доступность
@@ -40,16 +25,15 @@
 - **accumulated** - накопленный
 - **accumulation** - накопление
 - **accuracy** - точность
+- **accused** - обвиняемый
 - **ace** - туз
 - **act** - поступок
-- **Acting Director** - исполняющий обязанности
 - **actually** - на самом деле
 - **actuation** - приведение в действие
 - **adamant** - несокрушимый
 - **adjacent** - примыкающий
 - **adjective** - прилагательное
 - **admire** - восхищаться
-- **admit defeat** - признавать поражение
 - **adore** - обожать
 - **advisory** - консультативный
 - **affair** - дело
@@ -84,20 +68,19 @@
 - **amend** - изменить
 - **amperage** - сила тока
 - **amplification** - усиление
-- **An abrupt act** - резкий поступок
-- **an employee** - наемный рабочий
+- **amplifier** - усилитель
 - **ancestor** - предок
 - **angular** - угловой
 - **annual** - ежегодный
-- **anonymous survey** - анонимный опрос
 - **antagonistic** - антагонистический
+- **antenna** - антенна
 - **anticipation** - предвкушение
 - **anxious** - озабоченный, тревожный
 - **apex** - верхушка
 - **appeal** - апелляция
 - **append** - добавлять
 - **applied** - прикладная
-- **appoint to a position** - назначить на должность
+- **appoint** - назначить
 - **appointment** - назначение
 - **approach** - подход
 - **appropriate** - подходящий
@@ -107,12 +90,8 @@
 - **argent** - серебристый
 - **armchair** - кресло
 - **arrange** - оформить, организовать
-- **array combining** - объединение массивов
-- **array summation** - суммирование массива
 - **arrears** - задолженность
-- **Arrogant** - самонадеянный, высокомерный
-- **arrow functions** - функции стрелок
-- **as well** - также
+- **arrogant** - самонадеянный, высокомерный
 - **ascend** - восходить
 - **ascending** - восходящий
 - **aspire** - стремиться
@@ -126,10 +105,8 @@
 - **assume** - предполагать
 - **astounding** - поразительный
 - **asylum** - убежище
-- **at a glance** - на первый взгляд
 - **attemp** - попытка
 - **attempt** - попытка
-- **attitude to the situation** - отношение к ситуации
 - **attractions** - достопримечательности
 - **authorship** - авторство
 - **autopsy** - вскрытие трупа
@@ -153,31 +130,23 @@
 - **balance** - равновесие
 - **bandage** - бинт
 - **bandshift** - переключение диапазонов
-- **bank deposit** - банковский вклад
 - **barely** - едва
 - **bargain** - сделка
 - **bark** - кора
 - **baseline** - основание
 - **basis** - основа
-- **bathing suit** - купальный костюм
 - **batter** - долбить
 - **battered** - потрепанный
 - **battery** - аккумулятор
-- **battery backup** - резервная батарея
 - **bay** - залив
-- **Be calm.** - будьте спокойны
-- **Be patient.** - будьте терпеливы
-- **be trainable** - быть обучаемым
 - **beacon** - маяк
-- **bearer** - носитель
+- **bearer** - носитель, предъявитель
 - **bearing** - несущий
-- **Because as long as it flows, the mechanism cannot rise** - потому что он пока он течет механизм не может подниматься
 - **bedsheet** - простыня
 - **behalf** - от имени
 - **behaviour** - поведение
 - **behold** - созерцать
 - **beholder** - очевидец
-- **being indebted to someone** - быть должным кому-то
 - **belt** - пояс, ремень
 - **bench** - скамейка
 - **benchmark** - показатель
@@ -196,10 +165,10 @@
 - **bisque** - суп-пюре
 - **bitmap** - растровое изображение
 - **bizarre** - странный
+- **blanket** - одеяло
 - **blazing** - пылающий
 - **bleach** - отбеливатель
 - **bleached** - обесцвеченный
-- **Blend in with the crowd** - смешаться с толпой
 - **blink** - мерцать, мигать
 - **bliss** - блаженство
 - **blouse** - блузка
@@ -213,15 +182,12 @@
 - **borderline** - граница
 - **bore** - скука
 - **bored** - скучающий
-- **boring guy** - зануда
 - **bother** - беспокоить
-- **Bother you** - докучать
 - **bound** - связанный
 - **boundary** - граница
 - **box** - ящик
 - **brace** - распорка
 - **brake** - тормоз
-- **brake fluid** - тормозная жидкость
 - **bray** - толочь
 - **breach** - нарушение
 - **breached** - нарушенный
@@ -229,25 +195,22 @@
 - **breakout** - прорыв
 - **breed** - порода
 - **brew** - варить
+- **bribe** - подкупить
 - **bribery** - взяточничество
 - **brief** - краткий
 - **briefcase** - портфель
 - **briefly** - кратко
-- **bring it back to its original state** - привести к исходному состоянию
 - **broadcast** - телепередача
 - **bruise** - ушиб
 - **bugging** - прослушивание
-- **building up tasks** - наращивание задач
 - **bull** - бык
-- **bump** - врезаться
+- **bump** - ухаб, врезаться
 - **bumpy** - ухаб
 - **bunch** - кучка
-- **bundle** - пакет
+- **bundle** - пакет, связать
 - **burden** - бремя
 - **burrow** - нора
 - **bust** - обанкротиться
-- **by accident** - нечаянно
-- **by the time the program finishes executing, the result will have been received.** - к тому времени как программа закончит выполнение, результат будет уде получен
 
 ## C
 
@@ -255,19 +218,14 @@
 - **cabinet** - кабинет
 - **calculating** - расчётливый
 - **callerid** - идентификатор вызывающего абонента
-- **Can I make a permanent phone number , but to be able to not use** - Можно ли сделать постоянный номер телефона, но чтобы можно было некоторое время не пользоваться
-- **Can I make a permanent phone number without monthly payment?** - Можно ли сделать постоянный номер телефона без ежемесячной оплаты?
-- **Can we put our luggage under the seat or need to remove it on the shelf?** - Можно ли нам положить наш багаж под сидения или нужно обязательно убрать его на полку?
 - **cannonball** - пушечное ядро
 - **canopy** - навес
 - **capable** - способный
 - **capacitance** - емкость
 - **capacitor** - конденсатор
 - **capacity** - вместимость
-- **capital letter** - заглавная буква
 - **capricious** - капризный
 - **captivate** - увлечь
-- **car brakes** - тормоза машины
 - **carelessly** - небрежно
 - **carriage** - коляска
 - **cascade** - каскад
@@ -279,20 +237,18 @@
 - **cease** - прекращение
 - **ceil** - покрывать
 - **ceiling** - потолок
-- **ceiling vault** - свод потолка
 - **cell** - ячейка
 - **cellar** - подвал
 - **cellular** - сотовый
-- **cellular communication** - сотовая связь
-- **cellular level** - клеточный уровень
-- **centrifugal force** - центробежная сила
+- **census** - перепись
 - **cereal** - зерновой
 - **certain** - определенный
 - **challenging** - вызывающий
 - **chamber** - камера
 - **changeable** - изменчивый
 - **char** - обуглить
-- **charge** - заряд
+- **charge** - заряд, взымать
+- **charger** - зарядное устройство
 - **charity** - благотворительность
 - **cheat** - обмануть, обманывать
 - **checkpoint** - пропускной пункт
@@ -304,13 +260,15 @@
 - **chime** - звон
 - **choking** - удушение
 - **chop** - рубить
+- **chronicle** - летопись
 - **chunk** - кусок
 - **cinnamon** - корица
+- **circle** - круг
 - **circumstances** - обстоятельства
 - **citizenship** - гражданство
 - **clad** - плакированный
-- **claim** - претензия
-- **clamp** - зажим
+- **claim** - претензия, заявлять
+- **clamp** - зажим, зажимать
 - **clap** - хлопать
 - **clarify** - уточнить
 - **clarifying** - разъясняющий
@@ -320,14 +278,12 @@
 - **clay** - глина
 - **clearly** - отчётливо
 - **cleverence** - сообразительность
-- **clogging up** - засорять
-- **closet compartment** - отделение в шкафу
 - **closure** - закрытие
 - **clue** - ключ
 - **clumsy** - неуклюжий
 - **clutter** - беспорядок
 - **co-owner** - совладелец
-- **Coalescing** - Объединяющийся
+- **coalescing** - Объединяющийся
 - **coarse** - грубый
 - **coat** - пальто
 - **coerce** - принуждать
@@ -341,16 +297,10 @@
 - **collocation** - словосочетание
 - **colon** - двоеточие
 - **combination** - сочетание
-- **come along** - сопровождать
-- **come on by** - проходи мимо
-- **come on over** - приезжай ко мне
-- **come over** - приехать
 - **comma** - запятая
 - **comment** - высказывание
 - **commit** - совершить
-- **company shares** - акции компании
 - **compare** - сравнивать
-- **compare with** - сверять с
 - **compartment** - отсек
 - **compassion** - сострадание
 - **competition** - конкуренция
@@ -364,7 +314,6 @@
 - **compression** - сжатие
 - **compulsory** - обязательный
 - **computation** - вычисление
-- **computer board** - плата для компьютера
 - **concat** - объединить
 - **concatenation** - сцепление
 - **concern** - беспокойство
@@ -385,14 +334,11 @@
 - **confuse** - запутать
 - **congestion** - скопление
 - **conifer** - хвойное дерево
-- **coniferous tree** - хвойное дерево
 - **consecutive** - последовательный
+- **consequences** - последствия
 - **consider** - рассматривать
-- **considering that** - учитывая что
 - **consist** - состоять
 - **consistent** - последовательный
-- **consists of** - состоит из
-- **consonant letter** - согласная буква
 - **constraint** - ограничение
 - **constraints** - ограничения
 - **consume** - потреблять
@@ -403,10 +349,12 @@
 - **continual** - непрерывный
 - **continuous** - непрерывный
 - **contract** - договор
+- **contradict** - перечить
 - **contribution** - вклад
 - **convenience** - удобство
 - **convention** - соглашение
 - **conventionally** - традиционно
+- **convince** - убедить
 - **convincing** - убедительный
 - **cope** - справляться
 - **copse** - роща
@@ -414,8 +362,6 @@
 - **coroutine** - сопрограмма
 - **correspond** - соответствовать
 - **corresponding** - соответствующий
-- **Count on something** - рассчитывать на что-то
-- **count to one hundred** - считать до ста
 - **countdown** - обратный отсчет
 - **counteract** - противодействовать
 - **country** - страна
@@ -437,23 +383,21 @@
 - **credential** - учетные данные
 - **creek** - залив
 - **crescent** - полумесяц
-- **cross point** - точка пересечения
+- **crevice** - расщелина
 - **crossway** - пешеходный переход
 - **crucial** - ключевой
 - **crud** - мразь
+- **crush** - давка
 - **cumulative** - совокупный
 - **cumulatively** - совокупно
 - **cupboard** - буфет
 - **curb** - бордюр
 - **curly** - кудрявый
 - **current** - ток
-- **current intensity** - сила тока
-- **current strength** - сила тока
 - **curriculum** - учебный план
 - **curve** - кривая
 - **customer** - заказчик
 - **customs** - таможня
-- **customs fee** - таможенный взнос
 - **cutout** - вырез
 
 ## D
@@ -474,7 +418,6 @@
 - **decent** - порядочный
 - **deception** - обман
 - **deceptive** - обманчивый
-- **decide to act** - решиться на поступок
 - **decimal** - десятичный
 - **declaim** - декламировать
 - **decline** - снижение
@@ -483,7 +426,6 @@
 - **dedicate** - посвящать
 - **dedicated** - посвященный
 - **deepening** - углубление
-- **defend your opinion** - отстаивать свое мнение
 - **defer** - откладывать
 - **define** - определять
 - **defined** - определенный
@@ -499,7 +441,6 @@
 - **delt** - дельта
 - **deluge** - потоп
 - **delusion** - заблуждение
-- **delve into** - вникать
 - **demand** - спрос, требование
 - **demolish** - сносить
 - **demolition** - снос
@@ -522,18 +463,15 @@
 - **derived** - полученный
 - **descendant** - потомок
 - **descent** - спуск
-- **describe the plot briefly.** - распиши сюжет в кратце
 - **descripted** - описанный
 - **descriptive** - описательный
 - **desecrate** - осквернять
-- **desk drawer** - ящик стола
 - **desolation** - опустошение
-- **despair** - отчаяние
+- **despair** - отчаяние, впадать в отчаяние
 - **desperate** - отчаянный
 - **desperation** - отчаяние
 - **despicable** - презренный
 - **despite** - несмотря на
-- **Despite this** - несмотря на это
 - **despose** - презирать
 - **detach** - отсоединить
 - **determine** - определять
@@ -546,6 +484,7 @@
 - **devote** - посвятить
 - **devotion** - преданность
 - **dice** - игральная кость
+- **dielectric** - диэлектрик
 - **difficulty** - трудность
 - **diffuse** - рассеять
 - **digest** - переварить
@@ -554,16 +493,16 @@
 - **diligent** - прилежный
 - **dilute** - разбавить
 - **dim** - тусклый
+- **dip** - окунать
 - **dire** - ужасный
 - **direct** - направить
 - **directly** - напрямую
 - **disasters** - бедствия
 - **discard** - отбрасывать
-- **Discharge** - разряд
+- **discharge** - разряд
 - **disclaim** - отказывать
 - **disclose** - раскрывать
 - **disclosure** - раскрытие
-- **discount promotion** - акция скидочная
 - **disease** - заболевание
 - **disembark** - высадиться
 - **disgusting** - омерзительный
@@ -589,7 +528,7 @@
 - **distribute** - распределять
 - **distribution** - распределение
 - **distributor** - распределитель
-- **ditch** - ров
+- **ditch** - ров, канава, бросить, окапывать
 - **diverse** - разнообразный
 - **diversion** - отвлечение
 - **diversity** - разнообразие
@@ -599,38 +538,31 @@
 - **divinity** - божественность
 - **divisible** - делимое
 - **division** - деление
-- **division with remainder** - деление с остатком
 - **divorce** - расторжение брака
-- **Do you have this product from the catalog?** - Есть ли у вас в наличии данный товар из каталога?
 - **dodge** - изворачиваться
-- **does it match** - соответствует ли
 - **domain** - область
-- **Dome** - Купол
-- **door handle** - дверная ручка, ручка двери
+- **dome** - Купол
+- **doorway** - дверной проем
 - **dope** - наркотик
 - **dopey** - одурманенный
 - **dormant** - бездействующий
 - **dosimeter** - дозиметр
 - **dot** - точка
+- **doubt** - засомневаться
 - **dove** - голубь
-- **down jacket** - пуховик
 - **downward** - нисходящий
 - **dozen** - дюжина
 - **drabt** - серый
 - **draft** - проект
 - **drag** - тащить
-- **drag down** - перетаскивать вниз
 - **drain** - слив
 - **drainage** - дренаж
 - **drate** - чертов
 - **draw** - ничья
 - **drawdown** - просадка
 - **dread** - страшиться
-- **dress suit** - парадный костюм
 - **drove** - проехал
 - **drown** - тонуть
-- **drown out** - заглушить
-- **drowning pool** - бассейн для утопления
 - **dry** - сухой
 - **dual** - двойной
 - **duality** - двойственность
@@ -639,7 +571,6 @@
 - **durable** - прочный
 - **duty** - обязанность
 - **duvet** - одеяло
-- **duvet cover** - пододеяльник
 - **dweller** - обитатель
 - **dye** - краситель
 - **dystopia** - антиутопия
@@ -649,18 +580,15 @@
 - **each** - каждый
 - **eagerness** - рвение
 - **earn** - зарабатывать
-- **Eavesdropping** - подслушивать
+- **eavesdropping** - подслушивать
 - **edge** - край
-- **edge cache** - пограничный кэш
 - **edgy** - острый
 - **efficiency** - производительность
 - **effort** - усилие
 - **either** - любой
 - **elasticity** - упругость
 - **elbow** - локоть
-- **electric chain** - электрическая цепь
-- **electrical circuit** - электрическая цепь
-- **electrical resistance** - электрическое сопротивление
+- **electrode** - электрод
 - **elevate** - возвышать
 - **eliminate** - устранить
 - **elsewhere** - в другом месте
@@ -673,9 +601,8 @@
 - **emissive** - излучающий
 - **emitter** - передатчик
 - **empathy** - сочувствие
-- **employee** - работник
-- **employer** - работодатель
-- **employment opportunities** - трудоустройство
+- **employee** - наемный рабочий, работник
+- **employer** - работодатель, наниматель
 - **enamored** - влюбленный
 - **enclose** - окружать
 - **enclosing** - вшита
@@ -688,8 +615,7 @@
 - **engage** - вовлекать
 - **engagement** - помолвка
 - **enlightening** - поучительный
-- **enlightening the world** - просвещая мир
-- **envy** - зависть
+- **envy** - зависть, завидовать
 - **enzymes** - ферменты
 - **equality** - равенство
 - **equally** - поровну
@@ -697,8 +623,7 @@
 - **equipment** - аппаратура
 - **erasure** - подчистка
 - **escort** - сопровождение
-- **establish** - установить
-- **establish a relationship** - наладить отношения
+- **establish** - установить, наладить
 - **establishment** - учреждение
 - **estate** - имущество
 - **estimate** - оценивать
@@ -708,8 +633,6 @@
 - **evaluated** - оцененный
 - **evanescence** - исчезновение
 - **even** - даже
-- **even number** - четное число
-- **even though** - даже
 - **even-numbered** - четный
 - **evenly** - равномерно
 - **eventually** - в итоге
@@ -725,7 +648,6 @@
 - **exaggeration** - преувеличение
 - **exalted** - возвышенный
 - **exceeds** - превышает
-- **exclamation mark** - восклицательный знак
 - **execute** - выполнять
 - **execution** - казнь
 - **executive** - исполнительный
@@ -748,7 +670,6 @@
 - **extensible** - расширяемый
 - **extensive** - обширный
 - **extinguish** - потушить
-- **extra charge** - наценка
 - **extreme** - крайность
 
 ## F
@@ -762,8 +683,6 @@
 - **fainting** - обморок
 - **fair** - справедливый
 - **fairly** - довольно
-- **Fall through the ground** - провалиться под землю
-- **falling behind schedule** - отставать от графика
 - **fare** - плата за проезд
 - **farewell** - прощание
 - **fascinating** - очаровательный
@@ -771,20 +690,15 @@
 - **feasible** - осуществимый
 - **feather** - перо
 - **feature** - особенность
-- **fee** - взнос
+- **fee** - взнос, пошлина
 - **feedback** - отзыв
+- **fence** - ограда
 - **fertilizer** - удобрение
 - **fetch** - извлечь
 - **feud** - вражда
 - **fever** - лихорадка
 - **fiber** - волокно
 - **fiddle** - играть на скрипке
-- **figurative expression** - переносное выражение
-- **file extension** - расширение файла
-- **Final price with discount and promotion included** - Конечная цена с включенной скидкой и акцией
-- **Find a way out of the situation** - найти выход из положения
-- **Find all the flour sacks** - найти все мешки с мукой
-- **find out in advance** - узнать заранее
 - **finite** - конечный
 - **fir** - ель
 - **firm** - прочный, твердый
@@ -796,6 +710,7 @@
 - **flair** - чутье
 - **flap** - клапан
 - **flare** - вспышка
+- **flask** - колба
 - **flatten** - выравнивать
 - **flattening** - выравнивание
 - **flatter** - льстить
@@ -808,7 +723,6 @@
 - **fleet** - флот
 - **flick** - щелчок
 - **flint** - кремень
-- **float point** - плавающая точка
 - **flock** - стадо
 - **flood** - наводнение
 - **flop** - провалиться
@@ -817,18 +731,15 @@
 - **flyover** - эстакада
 - **foe** - враг
 - **foliage** - листва
-- **follow the planned path** - следовать намеченому пути
-- **followed by** - с последующим
 - **footing** - основание
-- **for his sake** - ради него
 - **forbidden** - запрещенный
+- **force** - принудить
 - **foreground** - передний план
 - **foreign** - иностранный
 - **forensics** - судебная экспертиза
-- **Forewarned means armed** - предупрежден - значит вооружен
 - **forge** - ковать
 - **forgive** - прощать
-- **Forgiveness** - прощение
+- **forgiveness** - прощение
 - **former** - бывший
 - **fortress** - крепость
 - **fossil** - ископаемое
@@ -845,7 +756,6 @@
 - **fugitive** - беглец
 - **fulfill** - выполнять
 - **fulfilled** - выполненный
-- **full-time lesson** - очное занятие
 - **funnel** - воронка
 - **furnished** - обставленный
 - **further** - дальнейший
@@ -854,39 +764,26 @@
 
 ## G
 
-- **gain strength** - набраться сил
 - **gains** - доходы
 - **gait** - походка
 - **gallow** - виселица
-- **gamma radiation** - гамма-излучение
 - **gap** - пробел
 - **gapless** - без зазора
 - **gateway** - ворота
 - **gather** - собирать
+- **gathering** - сход
 - **gauge** - калибр
 - **gee** - ничего себе
 - **generic** - общий
 - **genesis** - происхождение
 - **gesture** - жест
-- **Get around from the other side** - обойти с другой стороны
-- **Get around it** - обойти стороной
-- **Get confused** - запутаться
-- **get interested** - заинтересовать
-- **get off at the next stop** - выйти на следующей остановке
-- **Get out of it** - выкрутиться
-- **Get used to it** - осваиваться
 - **ginger** - имбирь
-- **give yourself away** - отдай себя полностью
 - **glance** - взгляд
 - **gleaming** - сверкающий
 - **glitter** - блестеть
 - **gloomy** - мрачный
-- **go ahead** - идти вперед
-- **go around on the right** - обойти справа
-- **Go around the corner** - зайти за угол
-- **Go beyond the limits** - выхоить за рамки
-- **Go with the flow** - плыть по течению
 - **goal** - цель
+- **gorge** - ущелье
 - **gorgeous** - великолепный
 - **grace** - грация
 - **grade** - класс
@@ -919,21 +816,18 @@
 - **half-finished** - недоконца
 - **half-light** - полумрак
 - **halfway** - на полпути
-- **halfway gone** - наполовину пройден
 - **hallway** - коридор
 - **halve** - делить пополам
+- **handkerchief** - носовой платок
 - **hang** - вешать
-- **hang around** - ошиваться
 - **haptic** - тактильный
 - **harsh** - суровый
 - **harvest** - сбор урожая
 - **haunt** - преследовать
 - **haunted** - часто посещаемый
-- **have the property** - обладать свойством
 - **hayloft** - сеновал
 - **haystack** - стог сена
 - **hazard** - опасность
-- **Head of Department** - начальник отдела
 - **headquarters** - штаб-квартира
 - **heap** - куча
 - **heaven** - небо
@@ -961,15 +855,13 @@
 - **hose** - шланг
 - **hospitality** - гостеприимство
 - **hostage** - заложник
-- **hot springs** - горячие источники
 - **hourglass** - песочные часы
 - **housing** - жильё
 - **hover** - парить
-- **how to get the most out of** - как выжать максимум из
 - **howl** - выть
-- **humble** - скромный
+- **humble** - скромный, смирять
 - **humiliate** - унизить
-- **Humiliating** - унизительно
+- **humiliating** - унизительно
 - **hustle** - толкотня
 - **hydrogen** - водород
 - **hyper** - сверх
@@ -977,17 +869,10 @@
 
 ## I
 
-- **I can't keep up.** - я не поспеваю
-- **I condemn** - я осуждаю
-- **I condemn this statement** - я осуждаю это высказывание
-- **I didn't get it right** - недоконца понял
-- **I didn't quite understand the question** - не сомсем понял вопрос
-- **I got mixed up** - я перепутал
-- **I knew it right away.** - я сразу так и понял
 - **idle** - праздный
 - **ignite** - поджигать
 - **image** - образ
-- **Immaculate** - безукоризненный
+- **immaculate** - безукоризненный
 - **immense** - огромный
 - **immer** - погружение
 - **immersion** - погружение
@@ -1004,22 +889,15 @@
 - **implementation** - реализация
 - **implicit** - неявный
 - **impossible** - невозможно
-- **in advance** - заранее
-- **in progress** - в процессе
-- **in spite of** - несмотря на
-- **In the order of things** - в порядке вещей
-- **in touch** - на связи
 - **inaccurate** - неточный
 - **inadequate** - неадекватный
 - **incantation** - заклинание
 - **incapable** - неспособный
 - **inch** - дюйм
 - **incidence** - случай
-- **incident ray** - падающий луч
 - **income** - доход, заработок
 - **incomplete** - незавершенный
 - **incorporate** - объединять
-- **increased tactility** - повышенная тактильность
 - **increment** - прирост
 - **indeed** - действительно
 - **indefinitely** - неопределенно
@@ -1043,17 +921,15 @@
 - **inline** - встроенный
 - **inner** - внутренний
 - **insane** - безумный
+- **insatiability** - ненасытность
 - **inscription** - надпись
 - **insert** - вставлять
 - **insist** - настаивать
 - **insistance** - настойчивость
 - **insolve** - неплатежеспособный
 - **instance** - пример
-- **instead of** - взамен
 - **institution** - учреждение
 - **insufficient** - недостаточный
-- **insulated pants** - утепленные штаны
-- **insulating material** - изоляционный материал
 - **insulator** - изолятор
 - **insult** - оскорбление
 - **insurance** - страхование
@@ -1061,23 +937,21 @@
 - **insurrection** - восстание
 - **integer** - целое число
 - **integrity** - целостность
-- **intend to** - намереваться
 - **intent** - намерение
 - **intention** - намерение
 - **intentional** - намеренный
 - **inter** - между
 - **intercept** - перехват
+- **interlayer** - прослойка
 - **interlocutor** - собеседник
 - **intermediary** - промежуточный
 - **intermission** - антракт
 - **internal** - внутренний
-- **internal combustion engine** - двигатель внутреннего сгорания
 - **intersection** - пересечение
 - **interstate** - межгосударственный
 - **intervention** - вмешательство
 - **interview** - собеседование
 - **invasive** - агрессивный
-- **Investigate the case** - расследовать дело
 - **investment** - вложение
 - **invocation** - вызов
 - **invoice** - накладная
@@ -1087,14 +961,8 @@
 - **irrelevant** - неуместный
 - **irresistible** - непреодолимый
 - **irrigation** - орошение
-- **is employed** - работает по найму
-- **is it any wonder** - стоит ли в этом удивляться
-- **is it any wonder?** - стоит ли в этом удивляться?
 - **issue** - вопрос, исход
 - **issued** - выпущен
-- **It consists of** - представляет из себя, он состоит из
-- **it works flawlessly** - работает безотказно
-- **It's crowded** - людно
 - **iterable** - повторяемый
 - **iterate** - повторять
 - **iterating** - повторяющийся
@@ -1105,12 +973,9 @@
 
 - **jaded** - измученный
 - **jar** - кувшин
-- **jet lag** - расстройство суточного биоритма в связи с дальним перелетом
-- **job evaluation** - оценка работы
-- **joint event** - совместное мероприятие
 - **junction** - соединение
 - **juridical** - юридический
-- **just like that** - просто так
+- **jury** - присяжные
 - **justification** - обоснование, оправдание
 - **justified** - оправданный
 - **justify** - обосновать, оправдывать
@@ -1118,16 +983,11 @@
 ## K
 
 - **keen** - проницательный
-- **keen on** - увлекаться
-- **keep in mind** - иметь ввиду
-- **keep someone at your expense** - содержать кого-то за свой счёт
 - **kernel** - ядро
 - **keybinding** - привязка клавиш
+- **keyhole** - замочная скважина
 - **keystroke** - нажатие клавиши
 - **kindle** - зажигать
-- **know ahead of time** - знать наперед
-- **known errors** - известные ошибки
-- **known up front** - известный заранее
 - **knuckle** - сустав пальца
 
 ## L
@@ -1149,27 +1009,22 @@
 - **layered** - многослойный
 - **layoff** - увольнение
 - **layout** - макет
-- **Lead the narrative** - вести повествование
-- **lean on** - опереться на
-- **Lean on your elbows** - облокотиться
 - **leap** - прыгать
+- **learn** - усвоить
 - **ledge** - уступ
 - **legit** - законны
 - **lever** - рычаг
 - **leverage** - рычаг
 - **limitation** - ограничение
 - **limp** - хромать
-- **line break** - перенос строки
 - **lint** - корпия
 - **lipped** - загнутый
-- **list the basic concepts** - перечисли основные понятия
 - **lit** - освещенный
 - **lite** - легкий
 - **literal** - константа, буквальный
 - **literally** - буквально
 - **literals** - литералы
 - **litter** - мусорить
-- **Load capacity** - грузоподъемность
 - **loan** - кредит, ссуда
 - **lockstep** - единый шаг
 - **locomotion** - передвижение
@@ -1180,10 +1035,8 @@
 - **lookahead** - предвидение
 - **loony** - чокнутый
 - **loosely** - свободно
-- **Lose sight of** - упустить из виду
 - **loseless** - без потерь
 - **lounge** - гостиная
-- **Lower it** - спустить
 - **lumen** - просвет
 - **lunar** - лунный
 - **lunges** - выпады
@@ -1197,12 +1050,8 @@
 - **maintain** - поддерживать
 - **maintainability** - ремонтопригодность
 - **maintained** - поддерживается
+- **maintainer** - сопровождающий
 - **maintenance** - обслуживание
-- **make a contribution** - внести вклад
-- **make a mess** - напутать
-- **make an appointment** - назначить встречу
-- **make an effort** - приложить усилие
-- **Making excuses** - оправдываться
 - **manage** - руководить
 - **maneuver** - маневр
 - **manual** - инструкция
@@ -1219,7 +1068,6 @@
 - **matterm** - важно
 - **mature** - зрелый
 - **mayhem** - нанесение увечья
-- **mean score** - средний балл
 - **meet** - соответствовать
 - **mellow** - сочный
 - **melon** - дыня
@@ -1229,13 +1077,11 @@
 - **mercenary** - наемник
 - **mercy** - пощада
 - **merge** - поглощать
-- **merge with** - слиться с
 - **mesmer** - гипнотизер
 - **mesmerized** - загипнотизированный
-- **mess around** - валять дурака
 - **mild** - мягкий
 - **minerals** - полезные ископаемые
-- **Miscellaneous** - Разнообразный
+- **miscellaneous** - Разнообразный
 - **mischief** - зло
 - **misconception** - неправильное представление
 - **miserable** - несчастный
@@ -1245,20 +1091,12 @@
 - **misleading** - вводящий в заблуждение
 - **mist** - туман
 - **mitigate** - смягчать
-- **mix up** - перепутать
-- **mixed up the values** - перепутал значения
-- **mobile communication** - мобильная связь
-- **mobile connection** - мобильная связь
 - **mock** - издеваться
 - **mockup** - макет
-- **mode of life** - быт
 - **mold** - плесень
 - **momentum** - импульс
-- **more or less** - более-менее
-- **more precisely** - более точно
 - **morrow** - утро
 - **moss** - мох
-- **motion warping** - искажение движения
 - **mould** - плесень
 - **mount** - монтировать
 - **mudslide** - оползень
@@ -1266,18 +1104,16 @@
 - **mural** - фреска
 - **mutable** - изменчивый
 - **mutual** - взаимный
-- **mutual assistance** - взаимопомощь
 - **mutually** - взаимно
 - **muzzle** - морда
 
 ## N
 
-- **nail** - ноготь
+- **nail** - ноготь, прибивать
 - **nap** - вздремнуть
 - **napture** - дремота
 - **narrow** - узкий
 - **narrowing** - сужение
-- **narrowing down** - суживать
 - **naturally** - естественно
 - **naughty** - непослушный
 - **necessity** - необходимость
@@ -1291,20 +1127,14 @@
 - **nexus** - связь
 - **nightshift** - ночная смена
 - **nitrogen** - азот
-- **no pain no gain** - под лежачий камень вода не течёт
 - **noble** - благородный
 - **nocture** - ночная жизнь
 - **node** - узел
-- **not accepted here** - здесь не принято
-- **not my shift** - не в мою смену
 - **notation** - обозначение
 - **notch** - насечка
-- **notice the obvious** - замечать очевидное
 - **notification** - извещение, оповещение
 - **notorious** - пресловутый
 - **novice** - новичок
-- **nuclear fusion** - ядерный синтез
-- **number is even** - число четное
 
 ## O
 
@@ -1313,7 +1143,6 @@
 - **oblige** - обязывать
 - **obscure** - смутный
 - **observation** - наблюдение
-- **observation deck** - смотровая площадка
 - **observe** - наблюдать
 - **obstacle** - препятствие
 - **obstacles** - препятствия
@@ -1325,24 +1154,17 @@
 - **occure** - происходить
 - **occurrence** - происшествие
 - **odd** - странный, нечетный
-- **odd number** - нечетное число
 - **off-grid** - автономный режим
 - **offense** - оскорбление
 - **offensive** - агрессивный
 - **offensively** - оскорбительно
-- **office department** - отдел офиса
 - **offset** - смещение
 - **often** - часто
 - **omit** - пропускать
 - **omitted** - опущено
-- **on average** - в среднем
-- **On purpose** - нарочно
-- **one appointment** - одно назначение
 - **onward** - далее
 - **opaque** - непрозрачный
-- **opposite** - противоположный
-- **optical fiber** - оптоволокно
-- **ordering grocery delivery from a store** - заказ доставки продуктов из магазина
+- **opposite** - противоположный, противоположность
 - **ore** - руда
 - **otherwise** - иначе
 - **outage** - перерыв в работе
@@ -1392,12 +1214,8 @@
 - **pattern** - шаблон
 - **pavement** - тротуар
 - **pawl** - защелка
-- **Pay attention** - обратиь внимание
-- **pay off the debt** - погасить долг
 - **payload** - полезная нагрузка
-- **payment receipt** - чек на оплату
 - **peaceful** - мирный
-- **pedestrian crossing** - пешеходный переход
 - **pedometer** - шагомер
 - **peer** - равный
 - **penetrate** - проникать
@@ -1418,7 +1236,6 @@
 - **pile** - куча
 - **pillowcase** - наволочка
 - **pine** - сосна
-- **pine tree** - сосна
 - **pinnacle** - вершина
 - **pipeline** - трубопровод
 - **piston** - поршень
@@ -1430,12 +1247,10 @@
 - **planty** - мягкий
 - **pleasant** - приятный
 - **plenty** - множество
-- **Pluck it from the branch** - срывать с ветки
 - **plumbing** - водопровод
 - **plural** - множественное число
 - **pod** - стручок
-- **point out** - указать
-- **point to** - указать на
+- **polarity** - полярность
 - **polishing** - полировать
 - **polite** - вежливый
 - **ponder** - обдумывать
@@ -1450,12 +1265,9 @@
 - **pot** - банка
 - **potent** - сильнодействующий
 - **potentiometer** - потенциометр
-- **pour out the contents** - высыпать содержимое
-- **power socket** - розетка
 - **praise** - хвалить
 - **prawn** - креветка
 - **prayer** - молитва
-- **prayer hall** - молельня
 - **precedence** - старшинство
 - **precious** - драгоценный
 - **precipitation** - осадок
@@ -1464,7 +1276,7 @@
 - **precision** - точность
 - **predict** - прогнозировать
 - **preemptive** - упреждающий
-- **Preface** - предисловие
+- **preface** - предисловие
 - **preliminarily** - предварительно
 - **premeditation** - преднамеренность
 - **premise** - предпосылка
@@ -1488,7 +1300,6 @@
 - **prodigy** - дарование
 - **product** - товар
 - **production** - производство
-- **production costs** - издержки производства
 - **proficient** - опытный
 - **profit** - прибыль
 - **profitable** - рентабельный
@@ -1496,7 +1307,6 @@
 - **prohibition** - запрет
 - **projectile** - метательный
 - **prominent** - видный
-- **Promotion discount** - Скидка по акции
 - **prompt** - срочный
 - **prone** - склонный
 - **pronoun** - местоимение
@@ -1507,6 +1317,7 @@
 - **propose** - предлагать
 - **props** - реквизит
 - **propulsion** - продвижение
+- **prosecutor** - обвинитель
 - **prosperity** - процветание
 - **provide** - предоставить
 - **proximal** - ближайший
@@ -1515,7 +1326,6 @@
 - **pruning** - обрезка
 - **pry** - любопытствовать
 - **puddle** - лужа
-- **pull on** - натягивать
 - **pulldown** - опускание
 - **pulp** - мякоть
 - **pump** - насос
@@ -1523,20 +1333,18 @@
 - **purge** - чистка
 - **purpose** - цель
 - **push** - толкать
-- **put the piece of mechanism back in place** - поставить кусок механизма на место
 
 ## Q
 
+- **quadrilateral** - четырехугольник
 - **quantity** - количество
 - **quarry** - карьер
 - **quarter** - четверть
 - **query** - запрос
-- **question about the assignment** - вопрос по заданию
 - **queue** - очередь
 - **queued** - поставленный в очередь
 - **quirk** - причуда
 - **quite** - довольно
-- **quotation marks** - кавычки
 - **quote** - цитата
 - **quotient** - коэффициент
 
@@ -1546,9 +1354,7 @@
 - **radix** - основание
 - **raft** - плот
 - **rag** - тряпка
-- **Raise your salary** - плвысить зарплату
 - **rampage** - буйство
-- **random access memory** - оперативная память
 - **randsom** - случайная связь
 - **rang** - звонил
 - **ranked** - упорядоченный
@@ -1558,12 +1364,11 @@
 - **ratio** - соотношение, коэффициент
 - **rave** - бредить
 - **ravine** - овраг
-- **raw power** - необузданная мощь
-- **Reach the destination** - достичь места назначения
 - **rear** - задний
 - **rebind** - повторная привязка
 - **recall** - отзыв
-- **Reception** - приемная
+- **receiver** - приемник
+- **reception** - приемная
 - **reckless** - безрассудный
 - **reckon** - рассчитывать
 - **reckoning** - расплата
@@ -1576,25 +1381,20 @@
 - **recurring** - повторяющийся
 - **redirect** - перенаправлять
 - **redistribution** - перераспределение
-- **reducing space usage** - уменьшение занимания места
-- **reducing the size** - уменьшение размера
 - **reduction** - сокращение
-- **reduction in price** - удешевление
 - **redundant** - избыточный
 - **redux** - возвращение
-- **reed** - тростник
+- **reed** - тростник, камыш
 - **refer** - относиться
 - **refine** - усовершенствовать
 - **refinery** - переработка
 - **reflect** - отражать
-- **reflecting on yourself** - размышлять просебя
 - **reflex** - рефлекс
 - **refund** - возврат, возврат денег
 - **refute** - опровергнуть
 - **regard** - уважение
 - **regarding** - относительно
 - **regardless** - несмотря на
-- **regardless of** - вне зависимости от
 - **regret** - сожаление
 - **rehearsal** - репетиция
 - **reimburse** - возмещать
@@ -1613,15 +1413,14 @@
 - **remake** - переделывать
 - **remark** - замечание
 - **remarkable** - замечательный
-- **remarks and sayings** - реплики и высказывания
 - **remaster** - обновить
 - **remedy** - средство
 - **reminder** - напоминание
 - **remission** - ремиссия
 - **remit** - переводить
-- **remove trailing line break** - удалить разрыв завершающей строки
 - **repeater** - ретранслятор
 - **repetitive** - повторяющийся
+- **rephrase** - перефразировать
 - **repose** - покой
 - **representative** - представитель
 - **resemble** - иметь сходство
@@ -1632,11 +1431,8 @@
 - **resilient** - упругий
 - **resist** - сопротивляться
 - **resolve** - разрешить
-- **responsible party** - ответственная сторона
 - **restless** - беспокойный
 - **restrict** - ограничивать
-- **results in a single type** - приводит к одному типу
-- **resume design** - оформление резюме
 - **retail** - розничная торговля
 - **retain** - удерживать
 - **retention** - удержание
@@ -1660,16 +1456,14 @@
 - **revolve** - вращаться
 - **reward** - награда
 - **rift** - разлом
+- **rig** - оснащать
 - **rightfully** - справедливо
 - **rip** - разрыв
-- **Rise up** - возвышаться
 - **rival** - соперник
-- **road works** - дорожные работы
 - **roar** - рычать
 - **robust** - крепкий
 - **rope** - веревка
 - **roster** - список
-- **rotary encoder** - поворотный энкодер
 - **rotate** - вращать
 - **rough** - грубый
 - **round** - круглый
@@ -1680,7 +1474,6 @@
 - **rumble** - грохот
 - **rumination** - размышления
 - **rundown** - наезжать
-- **runny nose** - насморк
 - **rush** - спешка
 - **ruthless** - беспощадный
 
@@ -1695,7 +1488,6 @@
 - **sanctuary** - святилище
 - **sape** - разумный
 - **sapient** - разумный
-- **satisfactory assessment** - удовлетворительная оценка
 - **savant** - ученый
 - **scaffold** - подмостки
 - **scaffolding** - подмости
@@ -1707,20 +1499,17 @@
 - **scion** - потомок
 - **scoop** - совок
 - **scope** - масштаб
-- **scope for variable** - область действия переменной
+- **scramble** - карабкаться
 - **scrap** - клочок
 - **screech** - визг
-- **screw driver** - отвертка
 - **scrum** - хватка
 - **scrumptious** - восхитительный
 - **scrutiny** - исследование
 - **sealed** - запечатанный
 - **seams** - швы
 - **seaside** - побережье
-- **secondary education** - среднее образование
 - **section** - отрезок
 - **secular** - светский
-- **See you again** - до новой встречи
 - **seemingly** - по-видимому
 - **seizure** - захват
 - **seldom** - редко
@@ -1737,15 +1526,11 @@
 - **sequental** - последовательный
 - **serenity** - безмятежность
 - **serum** - сыворотка
-- **Service sector** - сфера услуг
-- **servo drive** - сервопривод
 - **session** - визит
 - **set** - комплект, набор
-- **set aside in memory** - отложить в памяти
 - **severance** - разрыв
 - **severe** - суровый
 - **sewage** - сточные воды
-- **sewage system** - канализация
 - **sewer** - сточная труба
 - **shade** - оттенок
 - **shaft** - вал
@@ -1753,18 +1538,13 @@
 - **sharp** - острый
 - **sheaf** - пучок
 - **sheet** - лист
-- **shelf** - полка
+- **shelf** - полка, полушка
 - **shelter** - приют
 - **shepherd** - пасти
 - **shift** - сдвиг
-- **shift responsibility** - переложить ответственность
 - **shipped** - отправленный
 - **shivers** - дрожь
-- **shoe horn** - рожок для обуви
-- **shopping cart** - корзина покупок
-- **shopping cart of orders** - корзина заказов
 - **shore** - берег
-- **short circuit** - замыкание
 - **shortage** - нехватка
 - **shot** - кадр
 - **shove** - совать
@@ -1772,7 +1552,6 @@
 - **shrink** - сжиматься
 - **shrub** - кустарник
 - **shrumb** - сжиматься
-- **Shut yourself off** - отгораживаться
 - **shutters** - ставни
 - **sibling** - родной брат
 - **siblings** - братья и сестры
@@ -1784,7 +1563,7 @@
 - **sighted** - зрячий
 - **signage** - вывеска
 - **significant** - существенный, значительный, значимый
-- **Similarity** - Сходство
+- **similarity** - Сходство
 - **simmer** - закипать
 - **simultaneously** - одновременно
 - **sinking** - тонущий
@@ -1803,11 +1582,11 @@
 - **slay** - убивать
 - **sleepover** - ночевка
 - **sleeve** - рукав
+- **slice** - срез
 - **slide** - горка, скользить
 - **slight** - незначительный
 - **slightly** - слегка
 - **slim** - тонкий
-- **slip it in** - подсунуть
 - **slippers** - тапки
 - **sludge** - осадок
 - **slump** - спад
@@ -1832,6 +1611,7 @@
 - **specificity** - особенность
 - **spell-checking** - проверка орфографии
 - **spike** - шип
+- **spire** - шпиль
 - **spit** - плеваться
 - **splat** - шлепок
 - **splatter** - всплеск
@@ -1842,9 +1622,7 @@
 - **spotless** - безупречный
 - **spotlight** - прожектор
 - **spread** - разброс, распространение
-- **spread pattern** - модель распространения
 - **spreadsheet** - сводная таблица
-- **sprinkle salt on the floor** - просыпать соль на пол
 - **squash** - раздавить
 - **squat** - приседать
 - **squeamish** - брезгливый
@@ -1855,19 +1633,15 @@
 - **stale** - несвежий
 - **stampede** - паническое бегство
 - **stand** - стоять
-- **stand for** - подставка для
-- **Standing in one place** - стоять на одном месте
 - **standout** - выдающийся
 - **stash** - припрятать
 - **state** - государство
-- **state is shared** - состояние является общим
 - **statement** - заявление
-- **stay with your opinion** - оставаться при своем мнении
 - **stead** - земельный участок
 - **steady** - устойчивый
 - **steer** - управлять
 - **stellar** - звездный
-- **step-by-step planning** - поэтапное планирование
+- **stencil** - трафарет
 - **sterling** - полноценный
 - **stew** - тушить
 - **sticky** - липкий
@@ -1878,11 +1652,9 @@
 - **stink** - вонь
 - **stint** - скупиться
 - **stock** - акция, склад
-- **stock quantity** - количество на складе
 - **stoke** - топить
 - **strand** - прядь
 - **strap** - ремень
-- **stray people** - бродячие люди
 - **stretch** - растягивать, протяжение
 - **strip** - полоса
 - **stripe** - полоса
@@ -1890,7 +1662,6 @@
 - **stuff** - материал
 - **stuffed** - набитый
 - **stunning** - ошеломляющий
-- **Style Exaggeration** - Стилевое преувеличение
 - **subarding** - подчиненный
 - **submit** - представить
 - **subordinate** - подчиненный
@@ -1904,7 +1675,6 @@
 - **substring** - подстрока
 - **subtract** - вычитать
 - **subtraction** - вычитание
-- **subtraction of numbers** - вычитание чисел
 - **suburban** - пригородный
 - **suburbs** - предместья
 - **subversion** - подрывная деятельность
@@ -1915,14 +1685,10 @@
 - **superconductor** - сверхпроводник
 - **superior** - превосходящий
 - **supervisor** - руководитель
-- **supply and demand** - спрос и предложение
 - **suppose** - предполагать, предположить
-- **Suppress memories** - подавлять воспоминания
 - **supremacy** - верховенство
 - **supreme** - высший
-- **surface tension of water** - поверхностное натяжение воды
 - **surge** - волна
-- **surge protection** - защита от перенапряжения
 - **surpass** - превосходить
 - **surrender** - сдаваться
 - **surveillance** - наблюдение
@@ -1934,9 +1700,7 @@
 - **swarm** - рой
 - **sway** - взмах
 - **sweat** - пот
-- **swell up** - разбухать
 - **swift** - быстрый
-- **swimming trunks** - плавки
 - **swing** - качели, качать
 - **swish** - шелест
 - **switch** - выключатель
@@ -1948,12 +1712,9 @@
 - **tablecloth** - скатерть
 - **tangle** - запутывать
 - **tape** - лента
-- **task condition** - условие задачи
-- **tax assessment** - налоговое обложение
 - **teapot** - чайник
 - **tears** - слезы
 - **template** - шаблон
-- **template literals** - шаблонные литералы
 - **temporary** - временный
 - **temptation** - искушение
 - **tenant** - арендатор
@@ -1963,73 +1724,9 @@
 - **terrain** - местность
 - **terrestrial** - земной
 - **terrified** - напуганный
-- **test tube** - пробирка
 - **testament** - завещание
-- **the abyss** - пропасть
-- **The accused** - обвиняемый
-- **The amplifier** - усилитель
-- **The antenna** - антенна
-- **the bearer** - предъявитель
-- **The capacitor** - конденсатор
-- **The census** - перепись
-- **The chair broke** - кресло сломалось
-- **the change of day and night** - смена дня и ночи
-- **The charger** - зарядное устройство
-- **The chronicle** - летопись
-- **the conditioned reflex** - условный рефлекс
-- **The confidence index** - индекс доверия
-- **the consequences** - последствия
-- **the court case** - судебное дело
-- **The crevice** - расщелина
-- **The crush** - давка
-- **the dielectric** - диэлектрик
-- **The ditch** - канава
-- **The doorway** - дверной проем
-- **the efficiency factor of the action** - коэффициент полезности действия
-- **the electrode** - электрод
-- **the employer** - наниматель
-- **the fee** - пошлина
-- **The fence** - ограда
-- **The flask** - колба
-- **The gathering** - сход
-- **The gorge** - ущелье
-- **The insatiability** - ненасытность
-- **the interlayer** - прослойка
-- **The intersection point** - точка пересечения
-- **The jury** - присяжные
-- **The keyhole** - замочная скважина
-- **The maintainer** - сопровождающий
-- **the numerical sequence** - числовая последовательность
-- **The old wooden door slowly closes with a creak** - старая деревянная дверь медленно закрывается со скрипом
-- **The opposite** - противоположность
-- **The polarity** - полярность
-- **the power grid** - электросеть, энергосеть
-- **The prosecutor** - обвинитель
-- **the protective mechanism** - защитный механизм
-- **the proven path** - проверенный путь
-- **The quadrilateral** - четырехугольник
-- **The receiver** - приемник
-- **The reed** - камыш
-- **The shard** - осколок
-- **the shelf** - полушка
-- **The spire** - шпиль
-- **The stencil** - трафарет
-- **the string binding is invalid** - недопустима привязка к строке
-- **the text that surrounds the logo in a semicircle** - текст, который полукругом окружает логотип
-- **The Town Hall** - ратуша
-- **the trade union** - профсоюз
-- **The transmitter** - передатчик
-- **the value of the variable** - значение переменной
-- **The vault** - свод
-- **The voice of reason** - голос разума
-- **the vowel letter** - гласная буква
-- **The whirlpool** - водоворот
-- **the will** - завещание
 - **therefore** - следовательно
 - **thickets** - заросли
-- **Things are in a neglected state** - дела в запущенноим состояние
-- **Think about it** - задумываться
-- **think over the algorithm of actions** - продумывать алгоритм действий
 - **thirsty** - жаждущий
 - **thousand** - тысяча
 - **thrift** - бережливость
@@ -2040,54 +1737,19 @@
 - **tickle** - щекотать
 - **tide** - прилив
 - **tie** - галстук
-- **tied up** - связаны
 - **tier** - уровень
 - **tight** - плотный
 - **til** - кунжут
 - **tile** - плитка
 - **tilling** - обработка почвы
-- **time trial** - испытание временем
 - **timestamp** - отметка времени
 - **tingle** - покалывание
 - **tinkering** - мастерить
 - **tire** - шина
 - **tireless** - неутомимый
 - **tissue** - ткань
-- **to appoint** - назначить
-- **to be obliged** - быть обязанным
-- **to bribe** - подкупить
-- **to bring you up to date** - вводить в курс дела
-- **to bundle** - связать
-- **to cash out** - обналичивать
-- **to charge** - взымать
-- **to charge for something** - предъявлять за что-то
-- **to claim** - заявлять
-- **to clamp** - зажимать
-- **to clarify** - уточнить
-- **to contradict** - перечить
-- **to convince** - убедить
-- **to cover with varnish** - покрывать лаком
-- **to despair** - впадать в отчаяние
-- **to dip** - окунать
-- **to ditch** - бросить, окапывать
-- **to doubt** - засомневаться
-- **to draw a conclusion from the situation** - извлечь вывод из ситуации
-- **to envy** - завидовать
-- **to establish** - наладить
-- **to find out** - выяснять
-- **to force** - принудить
-- **to humble** - смирять
-- **to learn** - усвоить
-- **to look from the side** - посмотреть со стороны
-- **to nail** - прибивать
-- **to rephrase** - перефразировать
-- **to rig** - оснащать
-- **to scope something** - чтобы охватить что-то
-- **to scramble** - карабкаться
-- **to speak not out loud, but through yourself** - говорить не вслух, а просебя
-- **to toggle** - для переключения
+- **toggle** - для переключения
 - **toss** - бросать жребий
-- **touch sensor** - датчик касания
 - **tough** - прочный, жесткий
 - **toward** - в направлении
 - **traceback** - обратная связь
@@ -2099,6 +1761,7 @@
 - **transient** - преходящий
 - **transition** - переход
 - **transmission** - коробка передач
+- **transmitter** - передатчик
 - **traversal** - обход
 - **tray** - лоток
 - **tread** - топтать
@@ -2112,7 +1775,6 @@
 - **trim** - отделка
 - **tripper** - путешественник
 - **trodden** - растоптанный
-- **trodden path** - протоптанная тропинка
 - **trousers** - брюки
 - **trunc** - усечение
 - **truncate** - усекать
@@ -2141,24 +1803,21 @@
 - **undercover** - тайный
 - **underdog** - неудачник
 - **underground** - подземный
-- **underground passage** - подземный переход
 - **underline** - подчеркивать
 - **underneath** - под
-- **understand the topic** - разбираться в теме
 - **unemployment** - безработица
 - **unfold** - раскрываться
-- **Ungrateful** - неблагодарный
+- **ungrateful** - неблагодарный
 - **unhinged** - расстроенный
-- **Unidentified** - неопознанный
+- **unidentified** - неопознанный
 - **unidirectional** - однонаправленный
-- **unit of measurement** - единица измерения
 - **unleashed** - развязанная
 - **unload** - разгружать
 - **unparalleled** - беспримерный
 - **unreliable** - ненадежный
 - **unremarkable** - ничем не примечательный
 - **unripe** - незрелый
-- **Unsatisfactory** - неудовлетворительно
+- **unsatisfactory** - неудовлетворительно
 - **unshift** - неизменный
 - **until** - до тех пор
 - **untill** - до тех пор, пока
@@ -2169,12 +1828,9 @@
 - **unwell** - нездоровый
 - **unwieldy** - громоздкий
 - **unwind** - размотать
-- **unzip it** - разархивировать
-- **up tight** - туго натянутый
 - **upcoming** - предстоящий
 - **uppon** - наверху
 - **upside** - вверх
-- **upside down** - вверх ногами
 - **uptight** - встревоженный
 - **urge** - побуждать
 - **urgent** - срочный
@@ -2189,6 +1845,7 @@
 - **vanity** - тщеславие
 - **vantage** - преимущество
 - **vast** - обширный
+- **vault** - свод
 - **veggies** - овощи
 - **vending** - автомат
 - **vendor** - продавец
@@ -2221,39 +1878,23 @@
 
 - **wacky** - чокнутый
 - **wade** - переходить вброд
-- **walk on by** - пройдите мимо
 - **wallop** - удар кулаком
 - **wallow** - барахтаться
 - **wardrobe** - гардероб, шкаф
 - **warehouse** - склад
 - **warp** - деформировать
 - **warranty** - гарантия
-- **water tension** - натяжение воды
-- **wear out** - износиться
-- **what causes it to fail** - от чего выходит из строя
-- **what causes the battery to fail** - от чего выходит из строя аккумуляторная батарея
-- **What else do we have ahead of us** - что ещё у нас впереди
-- **What is missing** - чего не хватает
-- **what is the correct way to call it** - как правильно называть это
-- **what lies beneath** - что скрывается под этим
-- **What rate is the exchange of currency?** - По какому курсу совершается обмен валюты?
 - **whatever** - что угодно
-- **whatever you say** - все, что ты скажешь
 - **wheat** - пшеница
-- **wheat field** - поле пшеницы
-- **wheelchair on wheels** - кресло на колёсах
 - **whether** - будь то
 - **which** - который
-- **Who would say** - Кто бы говорил
+- **whirlpool** - водоворот
 - **wholesome** - благотворный
-- **wide awake** - проснуться
 - **wiggle** - покачивать
-- **Will I dream about** - будет мне сниться
+- **will** - завещание
 - **willpower** - сила воли
 - **wimp** - зануда
-- **winding up** - наматывать
 - **wipe** - протирать
-- **wipe out** - уничтожать
 - **wiring** - проводка
 - **wisdom** - мудрость
 - **wise** - мудрый
@@ -2264,13 +1905,11 @@
 - **wither** - увядать
 - **within** - внутри
 - **withstand** - выдерживать
-- **Witty** - остроумно
+- **witty** - остроумно
 - **wordless** - бессловесный
-- **work schedule** - график работы
 - **workflow** - рабочий процесс
 - **workload** - загруженность
 - **worldwide** - общемировой
-- **worse than** - хуже чем
 - **worship** - поклонение
 - **wound** - рана
 - **wrap** - заворачивать
@@ -2280,8 +1919,6 @@
 - **wreath** - венок
 - **wreck** - развалина
 - **wristband** - браслет
-- **write out** - выписать
-- **write the powers of 2 above each bit** - запишите степени 2 над каждым битом
 - **wrought** - кованный
 
 ## Y
@@ -2290,4 +1927,3 @@
 - **yell** - кричать
 - **yet** - пока
 - **yield** - уступать
-- **Your move** - ваш ход
